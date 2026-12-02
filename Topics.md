@@ -45,11 +45,7 @@ DSA WITH JAVASCRIPT
 
 # JavaScript DSA — Interview & Practical Mastery Map
 
----
-
 # PART 1 — BASICS
-
-Goal: Become comfortable writing and reasoning about simple DSA problems in JavaScript.
 
 ## 1. JavaScript Foundations for DSA
 
@@ -82,8 +78,6 @@ Goal: Become comfortable writing and reasoning about simple DSA problems in Java
 - `Math`
 - `Number`
 - Basic recursion
-
----
 
 ## 2. Complexity Basics
 
